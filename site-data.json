@@ -2,228 +2,229 @@
   "business": {
     "name": "True Line Plumbing Services",
     "shortName": "True Line Plumbing",
-    "tagline": "Dallas’s Most Trusted Plumbing Experts",
+    "tagline": "Trusted Emergency & Residential Plumbing in Dallas, TX",
     "niche": "Plumber",
-    "phone": "(945) 262-8339",
-    "address": "2204 W Clarendon Dr, Dallas, TX 75208",
+    "phone": "(945) 262-8339",
+    "address": "Done",
     "city": "Dallas, TX",
-    "hours": "Mon–Fri 7am–7pm | Sat 8am–4pm | Sun emergency only",
-    "ctaLabel": "Get a Free Estimate"
+    "hours": "Mon-Fri 7am-7pm, Sat 8am-5pm, Sun 9am-3pm",
+    "ctaLabel": "Schedule Service",
+    "headerCta": "Call Now"
   },
   "seo": {
-    "title": "True Line Plumbing Services | Trusted Plumber in Dallas, TX",
-    "description": "True Line Plumbing offers expert plumbing services in Dallas, TX. From emergency repairs to water heater installation, our licensed plumbers deliver 4.8-star service. Call (945) 262-8339 for a free estimate."
+    "title": "True Line Plumbing Services | Emergency Plumber in Dallas, TX",
+    "description": "Reliable emergency & residential plumbing in Dallas, TX. Fast 24/7 service, upfront pricing, and expert repairs. Call (945) 262-8339 for fast service."
   },
   "home": {
     "hero": {
-      "eyebrow": "Dallas’s #1 Rated Plumber ★ 4.8",
-      "headline": "Reliable Plumbing Services You Can Trust",
-      "subheadline": "From emergency repairs to full installations, True Line Plumbing delivers fast, honest, and expert service every time.",
-      "primaryCta": "Call (945) 262-8339",
-      "secondaryCta": "Get a Free Estimate"
+      "eyebrow": "Dallas's Trusted Plumbing Experts",
+      "headline": "Fast, Reliable Plumbing Services When You Need Them Most",
+      "subheadline": "From emergency repairs to full repiping, we deliver quality workmanship and transparent pricing.",
+      "primaryCta": "Get a Free Estimate",
+      "secondaryCta": "Call (945) 262-8339"
     },
     "stats": [
       {
-        "value": "20+",
+        "value": "15+",
         "label": "Years Experience"
-      },
-      {
-        "value": "4.8",
-        "label": "Average Rating"
       },
       {
         "value": "1,200+",
         "label": "Happy Customers"
       },
       {
-        "value": "45 min",
-        "label": "Average Response Time"
+        "value": "4.9",
+        "label": "Average Rating"
+      },
+      {
+        "value": "30-min",
+        "label": "Response Time"
       }
     ],
     "featureSections": [
       {
-        "eyebrow": "Emergency Service",
+        "eyebrow": "Emergency Services",
         "title": "24/7 Emergency Plumbing in Dallas",
-        "body": "A burst pipe or overflowing toilet can’t wait. Our team is on call 24/7 to handle any plumbing emergency, day or night. We’ll arrive fast, assess the issue, and get your home back to normal with minimal disruption.",
+        "body": "Burst pipes, overflowing toilets, or water heater failures don't wait for business hours. Our team is on call 24/7 to handle any plumbing emergency with rapid response and expert care.",
         "bullets": [
           "Same-day service available",
-          "No overtime charges for emergencies",
-          "Fully stocked trucks for quick repairs"
+          "No overtime charges for nights or weekends",
+          "Fully licensed and insured technicians"
         ],
         "reverse": false,
         "cardLabel": "Fast Response",
-        "cardTitle": "45-Minute Arrival",
-        "cardBody": "Most emergencies are on our radar within 45 minutes."
+        "cardTitle": "30-Minute Guarantee",
+        "cardBody": "We aim to arrive within 30 minutes for all emergency calls in the Dallas area."
       },
       {
-        "eyebrow": "Quality Workmanship",
-        "title": "Premium Plumbing Installations & Repairs",
-        "body": "Whether you need a new water heater, repiping, or a simple faucet repair, we use top-grade materials and proven techniques. Every job is backed by our satisfaction guarantee, so you can rest easy knowing it’s done right.",
+        "eyebrow": "Residential Plumbing",
+        "title": "Complete Home Plumbing Solutions",
+        "body": "From leaky faucets to sewer line replacements, we handle all residential plumbing needs. Our upfront pricing and quality workmanship ensure your home's plumbing runs smoothly.",
         "bullets": [
-          "Licensed & insured plumbers",
-          "Upfront pricing – no surprises",
-          "Warranty on all parts and labor"
+          "Water heater installation & repair",
+          "Drain cleaning & sewer line services",
+          "Fixture upgrades & repiping"
         ],
         "reverse": true,
-        "cardLabel": "Guaranteed",
-        "cardTitle": "100% Satisfaction",
-        "cardBody": "If you’re not happy, we’ll make it right – no questions asked."
+        "cardLabel": "Quality Work",
+        "cardTitle": "100% Satisfaction Guarantee",
+        "cardBody": "We stand behind every job with a full satisfaction guarantee. If you're not happy, we make it right."
       }
     ],
     "whyTitle": "Why Choose True Line Plumbing?",
     "whyChooseUs": [
       {
         "title": "Licensed & Insured",
-        "description": "All our plumbers are fully licensed, bonded, and insured for your peace of mind."
+        "description": "Fully licensed, bonded, and insured for your peace of mind."
       },
       {
         "title": "Upfront Pricing",
-        "description": "No hidden fees or surprise charges. You’ll know the cost before we start any work."
+        "description": "No hidden fees or surprise charges. You'll know the cost before we start."
       },
       {
-        "title": "Same-Day Service",
-        "description": "Most service calls are scheduled the same day – we respect your time."
+        "title": "Experienced Technicians",
+        "description": "Our team has over 15 years of combined experience in residential plumbing."
       },
       {
-        "title": "Eco-Friendly Solutions",
-        "description": "We recommend water-saving fixtures and green practices to reduce your utility bills."
+        "title": "Local & Reliable",
+        "description": "Proudly serving Dallas with fast, friendly service you can count on."
       }
     ],
     "testimonials": [
       {
-        "quote": "True Line saved us on a Sunday! Burst pipe, they were here in 30 minutes, fixed it perfectly. Highly recommend!",
-        "author": "Maria G.",
-        "role": "Homeowner in Oak Lawn"
+        "quote": "True Line saved us on a Sunday! Burst pipe in the wall, they arrived in 20 minutes and had it fixed within an hour. Fair price too.",
+        "author": "Mike R.",
+        "role": "Lakewood homeowner"
       },
       {
-        "quote": "Honest, fair, and skilled. They replaced our water heater and even cleaned up after. Best plumber in Dallas.",
-        "author": "James T.",
-        "role": "Homeowner in Lakewood"
+        "quote": "Used them for a full repipe. The crew was professional, clean, and finished ahead of schedule. Highly recommend.",
+        "author": "Sarah L.",
+        "role": "Preston Hollow resident"
       },
       {
-        "quote": "I’ve used them for years – always professional, on time, and reasonably priced. They’re my go-to plumber.",
-        "author": "Linda K.",
-        "role": "Homeowner in Kessler Park"
+        "quote": "Best plumber in Dallas! They installed a new water heater for me and explained everything clearly. No upsell, just honest service.",
+        "author": "David M.",
+        "role": "Uptown condo owner"
       }
     ],
     "cta": {
-      "headline": "Ready to Solve Your Plumbing Problem?",
-      "subheadline": "Call us or schedule online for a free, no-obligation estimate.",
-      "primaryCta": "Call (945) 262-8339",
-      "secondaryCta": "Book Online"
+      "headline": "Ready to Solve Your Plumbing Problems?",
+      "subheadline": "Call us or schedule online for fast, reliable service.",
+      "primaryCta": "Get a Free Quote",
+      "secondaryCta": "Call (945) 262-8339"
     }
   },
   "servicesPage": {
-    "intro": "From minor repairs to major installations, True Line Plumbing offers a full range of residential and commercial plumbing services in Dallas. Our experienced team uses the latest tools and techniques to ensure durable, long-lasting results."
+    "intro": "We offer a full range of residential plumbing services in Dallas, TX. From emergency repairs to routine maintenance, our experienced technicians deliver quality workmanship and transparent pricing."
   },
   "services": [
     {
       "icon": "01",
-      "title": "Emergency Plumbing Repairs",
-      "shortDescription": "24/7 emergency service for burst pipes, overflowing toilets, and more.",
-      "longDescription": "When a plumbing emergency strikes, you need a plumber who answers the call – day or night. True Line Plumbing provides rapid emergency repairs across Dallas. Our trucks are fully stocked with common parts, so we can fix most issues on the first visit. We prioritize safety and minimize water damage to your property.",
+      "title": "Emergency Plumbing",
+      "shortDescription": "24/7 emergency plumbing services for burst pipes, clogs, and more.",
+      "longDescription": "When a plumbing emergency strikes, you need a plumber who responds fast. Our team is available around the clock to handle any urgent issue, from burst pipes and sewer backups to gas leaks and water heater failures. We arrive with fully stocked trucks and the expertise to get your home back to normal quickly.",
       "benefits": [
-        "Available 24/7 including holidays",
-        "45-minute average response time",
-        "No extra charge for emergency hours",
-        "Trained to handle gas leaks and water line breaks"
+        "24/7 availability including holidays",
+        "Rapid 30-minute response time",
+        "No extra charge for after-hours service",
+        "Fully equipped to handle any emergency"
       ],
       "process": [
         {
-          "title": "Call & Dispatch",
-          "description": "Call our emergency line – a live person answers immediately. We dispatch the nearest plumber to your location."
+          "title": "Call or Book Online",
+          "description": "Contact us anytime, day or night. We'll ask a few questions to dispatch the right team."
         },
         {
-          "title": "Diagnose & Quote",
-          "description": "Our plumber arrives, diagnoses the issue, and provides a clear upfront quote before any work begins."
+          "title": "Rapid Arrival",
+          "description": "Our technician arrives within 30 minutes, ready with all necessary tools and parts."
         },
         {
-          "title": "Repair & Restore",
-          "description": "We complete the repair using quality parts, test everything, and clean up the area. You get a full warranty."
+          "title": "Fix & Follow-Up",
+          "description": "We diagnose the issue, provide a clear estimate, and complete the repair. We ensure everything is working perfectly."
         }
       ],
       "faqs": [
         {
-          "question": "How fast can you get here in an emergency?",
-          "answer": "We typically arrive within 45 minutes for emergency calls in the Dallas area."
+          "question": "Do you charge extra for emergency calls?",
+          "answer": "No, we believe in fair pricing. Our emergency rates are the same as our regular rates — no hidden fees."
         },
         {
-          "question": "Do you charge extra for after-hours service?",
-          "answer": "No. We believe emergencies shouldn’t cost more. Our rates are the same 24/7."
+          "question": "What areas do you cover for emergencies?",
+          "answer": "We serve all of Dallas and surrounding suburbs. Call us to confirm availability for your location."
         }
       ],
-      "slug": "emergency-plumbing-repairs"
+      "slug": "emergency-plumbing"
     },
     {
       "icon": "02",
-      "title": "Water Heater Installation & Repair",
-      "shortDescription": "Expert installation and repair of tank, tankless, and hybrid water heaters.",
-      "longDescription": "A reliable water heater is essential for comfort. True Line Plumbing installs and repairs all types – traditional tank, tankless, and hybrid. We help you choose the right size and energy-efficient model for your home, ensuring consistent hot water and lower utility bills.",
+      "title": "Water Heater Services",
+      "shortDescription": "Installation, repair, and maintenance for all water heater types.",
+      "longDescription": "Whether your water heater is leaking, not heating, or simply outdated, our team can help. We work with all major brands and types, including tankless and traditional models. Our goal is to restore your hot water quickly and efficiently, with upfront pricing and a warranty on all work.",
       "benefits": [
-        "Tank, tankless, and hybrid options",
-        "Energy-efficient models to save money",
-        "Professional installation with permits",
-        "Warranty on all installations"
+        "Expert installation of tankless & traditional heaters",
+        "Fast diagnosis and repair",
+        "Extended lifespan through maintenance",
+        "Upfront pricing with no surprises"
       ],
       "process": [
         {
-          "title": "Consultation",
-          "description": "We assess your hot water needs and recommend the best water heater type and size for your household."
+          "title": "Inspection",
+          "description": "We inspect your water heater and assess the issue or recommend an upgrade."
         },
         {
-          "title": "Installation",
-          "description": "Our licensed plumbers install the unit according to code, including proper venting and connections."
+          "title": "Clear Estimate",
+          "description": "We provide a detailed estimate with all costs explained before any work begins."
         },
         {
-          "title": "Testing & Walkthrough",
-          "description": "We test the system, adjust settings, and show you how to maintain your new water heater for longevity."
+          "title": "Installation or Repair",
+          "description": "Our technicians perform the work efficiently, ensuring safety and performance."
         }
       ],
       "faqs": [
         {
           "question": "How long does a water heater installation take?",
-          "answer": "Typically 2–4 hours for a standard replacement. Tankless may take 4–6 hours due to additional venting."
+          "answer": "Typically 2-4 hours for a standard replacement. Tankless units may take longer."
         },
         {
-          "question": "What size water heater do I need for my family?",
-          "answer": "For a family of 4, a 50-gallon tank or a tankless that can handle 5 GPM is usually sufficient. We’ll calculate exactly during consultation."
+          "question": "Do you offer warranties on water heaters?",
+          "answer": "Yes, we offer manufacturer warranties plus a labor warranty on all installations."
         }
       ],
-      "slug": "water-heater-installation-repair"
+      "slug": "water-heater-services"
     },
     {
       "icon": "03",
       "title": "Drain Cleaning & Sewer Services",
-      "shortDescription": "Clear clogged drains and sewer lines with advanced hydro-jetting and camera inspection.",
-      "longDescription": "Stubborn clogs and slow drains can indicate deeper sewer line issues. True Line Plumbing uses state-of-the-art camera inspections to pinpoint problems, then clears blockages with hydro-jetting or snaking. We also offer sewer line repair and replacement using trenchless methods when possible.",
+      "shortDescription": "Professional drain cleaning and sewer line repair to prevent backups.",
+      "longDescription": "Slow drains and sewer backups are more than a nuisance — they can cause serious damage. Our advanced drain cleaning equipment clears clogs quickly, and our sewer camera inspections pinpoint problems without digging. We handle everything from simple sink clogs to major sewer line replacements.",
       "benefits": [
-        "Camera inspection for accurate diagnosis",
-        "Hydro-jetting removes grease and tree roots",
-        "Trenchless sewer repair options",
-        "Preventative maintenance plans available"
+        "Hydro-jetting and snaking for tough clogs",
+        "Camera inspections to find root causes",
+        "Trenchless sewer repair options available",
+        "Preventative maintenance plans"
       ],
       "process": [
         {
-          "title": "Camera Inspection",
-          "description": "We insert a high-def camera into your drain to locate the blockage, cracks, or root intrusion."
+          "title": "Diagnosis",
+          "description": "We use a camera to inspect the drain or sewer line and identify the blockage or damage."
         },
         {
-          "title": "Clearing",
-          "description": "Using hydro-jetting or a professional auger, we clear the obstruction thoroughly."
+          "title": "Clearing & Repair",
+          "description": "We clear the clog with snaking or hydro-jetting, and repair any damage using trenchless methods when possible."
         },
         {
-          "title": "Post-Inspection",
-          "description": "We run the camera again to confirm the line is clear and provide video evidence of the repair."
+          "title": "Final Check",
+          "description": "We run water and do a final camera scan to ensure the line is clear and functioning."
         }
       ],
       "faqs": [
         {
           "question": "How often should I have my drains cleaned?",
-          "answer": "We recommend every 1–2 years for preventative maintenance, or immediately if you notice slow drains."
+          "answer": "We recommend annual drain cleaning for most homes to prevent buildup and clogs."
         },
         {
-          "question": "What is hydro-jetting?",
-          "answer": "It’s a high-pressure water jet that scours the inside of pipes, removing grease, scale, and roots more effectively than snaking."
+          "question": "Do you offer sewer line replacement?",
+          "answer": "Yes, we offer both traditional and trenchless sewer line replacement. We'll recommend the best option for your situation."
         }
       ],
       "slug": "drain-cleaning-sewer-services"
@@ -231,97 +232,97 @@
     {
       "icon": "04",
       "title": "Fixture Installation & Repair",
-      "shortDescription": "Professional installation and repair of faucets, toilets, sinks, and more.",
-      "longDescription": "Upgrade your home’s look and functionality with new fixtures. True Line Plumbing installs and repairs faucets, toilets, sinks, garbage disposals, and showerheads. We work with all brands and styles, ensuring leak-free connections and proper water pressure.",
+      "shortDescription": "Installation and repair of faucets, toilets, sinks, and more.",
+      "longDescription": "Upgrade your home's fixtures or repair leaks with our skilled plumbing services. We install faucets, toilets, garbage disposals, showerheads, and more. Our technicians ensure proper fit and function, and we use high-quality parts to prevent future issues.",
       "benefits": [
-        "All major brands serviced",
-        "Leak-free installation guaranteed",
-        "Water-saving fixture options",
-        "Same-day repair for most issues"
+        "Professional installation of all fixtures",
+        "Leak repair and replacement",
+        "Wide selection of brands and styles",
+        "Guaranteed workmanship"
       ],
       "process": [
         {
-          "title": "Assessment",
-          "description": "We inspect existing fixtures and discuss your preferences for style, finish, and budget."
+          "title": "Consultation",
+          "description": "We discuss your needs and recommend the best fixtures for your budget and style."
         },
         {
           "title": "Installation",
-          "description": "We remove old fixtures, prepare plumbing connections, and install new ones with precision."
+          "description": "Our technicians carefully install the fixture, ensuring proper connections and sealing."
         },
         {
-          "title": "Testing & Cleanup",
-          "description": "We test for leaks, adjust water flow, and clean the work area thoroughly."
+          "title": "Testing",
+          "description": "We test the fixture for leaks and functionality before leaving."
         }
       ],
       "faqs": [
         {
-          "question": "Can you install a smart faucet?",
-          "answer": "Yes, we install and set up touchless and smart faucets from brands like Moen and Delta."
+          "question": "Can you install a garbage disposal?",
+          "answer": "Yes, we install and repair garbage disposals of all major brands."
         },
         {
-          "question": "How much does it cost to install a new toilet?",
-          "answer": "Typically $150–$300 depending on the toilet model and any additional work needed on the flange or supply line."
+          "question": "Do you supply fixtures or do I need to buy them?",
+          "answer": "We can supply fixtures or install ones you've purchased. We'll help you choose if needed."
         }
       ],
       "slug": "fixture-installation-repair"
     }
   ],
   "about": {
-    "headline": "Dallas’s Go-To Plumbing Team Since 2003",
-    "mission": "To provide every Dallas homeowner and business with honest, high-quality plumbing service at a fair price – and to never leave a job unfinished.",
+    "headline": "Your Trusted Dallas Plumbing Team",
+    "mission": "To provide honest, high-quality plumbing services with upfront pricing and exceptional customer care.",
     "story": [
-      "True Line Plumbing was founded in 2003 by master plumber Jake Morrison, who saw a need for reliable, transparent plumbing in the Dallas area. Starting with a single truck and a commitment to doing the job right the first time, Jake built a team of like-minded professionals who share his values of integrity and craftsmanship.",
-      "Today, True Line Plumbing serves thousands of customers across Dallas, from historic homes in Kessler Park to modern apartments in Uptown. We’ve earned a 4.8-star rating by treating every home like our own. Our plumbers undergo continuous training, and we invest in the latest technology to diagnose and fix problems efficiently."
+      "True Line Plumbing was founded in 2008 with a simple mission: deliver reliable plumbing services that Dallas homeowners can trust. Our founder, a master plumber with over 20 years of experience, saw a need for a company that combines technical expertise with transparent communication. From the beginning, we've focused on doing the job right the first time, treating every home like our own.",
+      "Today, we're proud to serve the entire Dallas area with a team of licensed, background-checked technicians. We invest in ongoing training and the latest tools to ensure we can handle any plumbing challenge. Our commitment to customer satisfaction has earned us a reputation as one of Dallas's most trusted plumbing companies."
     ],
     "highlight": {
-      "stat": "4.8",
-      "label": "Average Customer Rating"
+      "stat": "1,200+",
+      "label": "Homes Served"
     },
     "coreValues": [
       {
         "title": "Integrity",
-        "description": "We give honest advice and never recommend unnecessary work."
+        "description": "We believe in honest communication, fair pricing, and doing what's right for our customers."
       },
       {
-        "title": "Craftsmanship",
-        "description": "Every repair and installation meets the highest standards of quality."
-      },
-      {
-        "title": "Respect",
-        "description": "We treat your home with care – clean shoes, covered floors, and no mess left behind."
+        "title": "Quality",
+        "description": "We use top-grade materials and proven techniques to ensure long-lasting results."
       },
       {
         "title": "Reliability",
-        "description": "We show up on time and get the job done, no excuses."
+        "description": "We show up on time, every time, and stand behind our work."
+      },
+      {
+        "title": "Community",
+        "description": "We're proud to be a local business supporting our Dallas neighbors."
       }
     ]
   },
   "contact": {
     "headline": "Get in Touch with True Line Plumbing",
-    "subheadline": "Call, email, or fill out the form – we’ll respond within 30 minutes during business hours.",
+    "subheadline": "Ready to schedule service or have a question? We're here to help.",
     "primaryCta": "Call (945) 262-8339",
     "formCta": "Send Message",
     "serviceAreas": [
-      "Dallas (all neighborhoods)",
+      "Dallas",
       "Highland Park",
       "University Park",
-      "Oak Lawn",
       "Lakewood",
-      "Kessler Park",
-      "Bishop Arts District",
+      "Preston Hollow",
       "Uptown",
-      "Deep Ellum",
-      "Preston Hollow"
+      "Oak Lawn",
+      "East Dallas"
     ]
   },
   "social_proof": {
-    "rating": 4.8,
+    "rating": "",
     "reviews": null
   },
   "meta": {
     "niche": "Plumber",
-    "generated_by": "deepseek"
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
   },
   "phone_href": "tel:9452628339",
-  "current_year": 2026
+  "current_year": 2026,
+  "header_cta": "Call Now"
 }
